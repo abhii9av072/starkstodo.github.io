@@ -1,0 +1,118 @@
+/* Hide all default cursor states */
+* {
+  cursor: url('cursor.png') 8 8, auto !important;
+  overflow: hidden;  /* Hide any overflow */
+}
+
+body {
+  cursor: url('cursor.png') 8 8, auto; /* path + hotspot position */
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom, rgb(77, 77, 77), rgb(22, 22, 22));
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.todo-item {
+  color: white;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 6px auto;
+  width: 70%;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.todo-item:hover {
+  background-color: #555;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #ffffff;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.page-container {
+  flex: 1; /* pushes footer to bottom */
+}
+
+.top-hero-h1 {
+  text-align: center;
+  align-items: center;
+  align-content: center;
+  color: #ffffff;
+}
+
+.sub-hero-text {
+  color: #ffffff;
+}
+
+.form-div {
+  display: flex;  /* Make it a flex container */
+  flex-direction: column;  /* Stack children vertically */
+  align-items: center;  /* Center children horizontally */
+  margin: 10px 0;  /* Add some vertical spacing for better layout */
+}
+
+.form-div input {
+  color: #555;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  margin-bottom: 10px;  /* Add space between input and button */
+}
+
+#btn-to-add-todo {
+  color: #000000;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  margin: 10px auto;  /* Center horizontally if needed, but flex should handle it */
+  padding: 8px 9px;  /* Reduced horizontal padding */
+  width: 120px;  /* Set a fixed width to make it shorter */
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;  /* Prevent text wrapping */
+  overflow: hidden;  /* Hide any overflow */
+  text-overflow: ellipsis;  /* Add ellipsis if text is too long */
+}
+
+#btn-to-add-todo:hover {
+  background-color: #ffffff;
+  color: #000000;
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 14px;
+  border-top: 1px solid #333;
+  margin-top: auto; /* key line that pins footer to bottom */
+}
+
+footer h3 a {
+    color: #ccc;
+}
